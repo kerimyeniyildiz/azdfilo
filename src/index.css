@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Brand color overrides */
+  --color-amber-500: #eaa70e; /* azdfilo primary */
+  --color-amber-600: #d6980d; /* azdfilo primary hover */
+  --color-amber-400: #eeb533; 
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+}
